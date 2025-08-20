@@ -240,9 +240,21 @@ export const InventoryTab = () => {
                     <p>Reason: {suggestion.reason}</p>
                   </div>
                   <div className="flex space-x-2 mt-3">
-                    <Button size="sm" variant="default">Order Now</Button>
-                    <Button size="sm" variant="outline">Schedule</Button>
-                  </div>
+                    <Button
+                      size="sm"
+                      variant="default"
+                      className="bg-black text-white hover:bg-blue-600 hover:text-white"
+                    >
+                      Order Now
+                    </Button>
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      className="border-blue-200 text-blue-200 hover:bg-blue-600 hover:text-white"
+                    >
+                      Schedule
+                    </Button>
+                    </div>
                 </div>
               ))}
             </div>

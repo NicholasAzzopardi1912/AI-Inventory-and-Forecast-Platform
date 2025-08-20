@@ -8,93 +8,90 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 248 250 252;
-    --foreground: 15 23 42;
+    /* Background and text */
+    --background: 220 15% 10%;  /* Keep dark background */
+    --foreground: 200 80% 40%;     /* Softer white for text */
 
-    --card: 255 255 255;
-    --card-foreground: 15 23 42;
+    /* Primary accent for data highlights */
+    --primary: 200 70% 50%;
+    --primary-foreground: 0 0% 100%;
 
-    --popover: 255 255 255;
-    --popover-foreground: 15 23 42;
+    --secondary: 220 25% 20%; /* navy-ish */
+    --secondary-foreground: 0 0% 100%; /* white text */
 
-    --primary: 99 102 241;
-    --primary-foreground: 255 255 255;
+    --metric-foreground: 220 25% 20%; /* dark slate gray */
 
-    --secondary: 241 245 249;
-    --secondary-foreground: 51 65 85;
+    --accent: 200 80% 60%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Muted panels or UI elements in lighter blue */
+    --muted: 200 30% 90%;
+    --muted-foreground: 220 15% 25%;
 
-    --muted: 241 245 249;
-    --muted-foreground: 100 116 139;
+    /* Card (currently pure white, causing readability issues) */
+    --card: 0 0% 100%;           /* Very light gray instead of white */
+    --card-foreground: 220 15% 15%; /* Dark gray text for readability */
 
-    --accent: 16 185 129;
-    --accent-foreground: 255 255 255;
+    --popover: 0 0% 98%;
+    --popover-foreground: 220 15% 15%;
 
-    --destructive: 239 68 68;
-    --destructive-foreground: 255 255 255;
-
-    --border: 226 232 240;
-    --input: 226 232 240;
-    --ring: 99 102 241;
+    /* Border, input, ring accents use your palette */
+    --border: 200 100% 70%;
+    --input: 200 100% 70%;
+    --ring: 200 100% 50%;
 
     /* Analytics specific colors */
-    --chart-primary: 99 102 241;
-    --chart-secondary: 16 185 129;
-    --chart-tertiary: 245 158 11;
-    --chart-quaternary: 139 92 246;
-    --chart-warning: 251 146 60;
+    --chart-primary: 200 100% 45%;
+    --chart-secondary: 180 90% 60%;
+    --chart-tertiary: 170 50% 30%;
+    --chart-quaternary: 180 40% 80%;
+    --chart-warning: 40 100% 50%;
     
     /* Status colors */
-    --success: 16 185 129;
+    --success: 140 80% 30%;
     --warning: 245 158 11;
     --error: 239 68 68;
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(252 94% 67%), hsl(158 64% 52%));
+    --gradient-primary: linear-gradient(135deg, hsl(252 94% 67%), hsl(0, 0%, 6%));
     --gradient-card: linear-gradient(145deg, hsl(255 255 255), hsl(248 250 252));
     --gradient-bg: linear-gradient(180deg, hsl(248 250 252), hsl(241 245 249));
     
     /* Shadows */
-    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --shadow-card: 0 1px 3px 0 rgb(9, 9, 9), 0 1px 2px -1px rgb(0 0 0 / 0.1);
     --shadow-elevated: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     --shadow-luxury: 0 25px 50px -12px rgb(0 0 0 / 0.25);
 
     --radius: 0.5rem;
 
-    --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 220 25% 15%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 200 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 30% 20%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 20% 30%;
+    --sidebar-ring: 200 100% 50%;
   }
 
   .dark {
-    --background: 2 6 23;
-    --foreground: 248 250 252;
+    --background: 220 15% 95%;  /* Light background */
+    --foreground: 220 15% 15%;  /* Dark text */
 
-    --card: 15 23 42;
-    --card-foreground: 248 250 252;
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 20%;
 
-    --popover: 15 23 42;
-    --popover-foreground: 248 250 252;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 20%;
 
-    --primary: 129 140 248;
-    --primary-foreground: 15 23 42;
+    --primary: 200 100% 40%;
+    --primary-foreground: 0 0% 100%;
 
     --secondary: 30 41 59;
     --secondary-foreground: 248 250 252;
 
-    --muted: 30 41 59;
-    --muted-foreground: 148 163 184;
+    --muted: 210 80% 70%;
+    --muted-foreground: 210 15% 60%;
 
     --accent: 52 211 153;
     --accent-foreground: 15 23 42;
